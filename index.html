@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camila Pinos — Portafolio Creativo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Camila Pinos</div>
+      <nav class="nav-links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#canvas-arte">Canvas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="../index.html">← Landing Grupal</a>
+        <button id="theme-toggle" class="btn btn-outline" type="button">
+          Modo Claro
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Presentación -->
+    <section id="sobre-mi">
+      <div class="container hero">
+        <div>
+          <span class="role-badge">
+            Ilustración • Fotografía • Animación • Blender 3D
+          </span>
+
+          <h1>Hola, soy Camila Pinos</h1>
+
+          <p>
+            Artista visual y creadora digital apasionada por contar historias
+            a través del dibujo, la captura fotográfica, la animación y el
+            modelado/renderizado 3D en Blender. Busco combinar estética,
+            movimiento y narrativa visual en cada proyecto.
+          </p>
+        </div>
+
+        <!-- IMAGEN DE PERFIL MODIFICADA -->
+        <img
+          class="avatar"
+          src="camila.jpeg"
+          alt="Retrato de Camila Pinos"
+        />
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades">
+      <div class="container">
+        <h2>Habilidades y áreas de interés</h2>
+        <div id="skills-container" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Portafolio -->
+    <section id="portafolio">
+      <div class="container">
+        <h2>Galería de trabajos</h2>
+        <div id="filter-buttons" class="filters"></div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Canvas -->
+    <section id="canvas-arte">
+      <div class="container canvas-wrapper">
+        <div>
+          <h2>Composición gráfica en Canvas</h2>
+          <p>Arte generativo inspirado en geometría, luz y color.</p>
+        </div>
+
+        <canvas id="art-canvas" width="760" height="320"></canvas>
+
+        <button
+          id="regenerate-canvas"
+          class="btn"
+          type="button"
+        >
+          Generar nueva composición
+        </button>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <div class="container">
+        <h2>Contacto</h2>
+
+        <form id="contact-form">
+          <div>
+            <label for="name">Nombre</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Tu nombre"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="email">Correo electrónico</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="correo@ejemplo.com"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="message">Mensaje</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Cuéntame sobre tu idea o proyecto..."
+              required
+            ></textarea>
+          </div>
+
+          <button class="btn" type="submit">
+            Enviar mensaje (Demo)
+          </button>
+
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de detalle del proyecto -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal">
+      <img id="modal-img" src="" alt="" />
+
+      <span id="modal-category" class="tag"></span>
+
+      <h3 id="modal-title" style="margin: 0.6rem 0 0.4rem;"></h3>
+
+      <p
+        id="modal-desc"
+        style="color: var(--muted); margin-bottom: 1rem;"
+      ></p>
+
+      <button id="close-modal" class="btn" type="button">
+        Cerrar
+      </button>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="container">
+      <p>
+        Camila Pinos • Portafolio Personal —
+        <a href="../index.html" style="color: var(--accent);">
+          Volver a la landing page grupal
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
